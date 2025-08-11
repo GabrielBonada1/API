@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <title>Teste API Usuário</title>
+</head>
+<body>
+    <h1>Buscar Usuário</h1>
+    <input type="text" id="usuario" placeholder="Digite o ID do usuário" />
+    <button onclick="Pessoa()">Buscar</button>
+
+    <div id="resultado"></div>
+
+    <script>
+    function Pessoa() {
+        let input1 = document.getElementById("usuario").value;
+
+        const ajax1 = new XMLHttpRequest();
+        ajax1.open('GET', 'https://jsonplaceholder.typicode.com/users/' + input1);
+        ajax1.send();
+
+        ajax1.onload = function () {
+            if (ajax1.status === 200) {
+                let user = JSON.parse(ajax1.responseText);
+                document.getElementById("resultado").innerHTML = `
+                    <p><strong>Nome:</strong> ${user.name}</p>
+                    <p><strong>Email:</strong> ${user.email}</p>
+                    <p><strong>Telefone:</strong> ${user.phone}</p>
+                `;
+            } else {
+                document.getElementById("resultado").innerHTML = "Usuário não encontrado.";
+            }
+        }
+
+        ajax1.onerror = function () {
+            document.getElementById("resultado").innerHTML = "Erro de conexão.";
+        }
+    }
+    </script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Projeto APIs</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+
+    <section id="cepSection">
+        <h1>Busca CEP (ViaCEP)</h1>
+        <input type="text" id="cepInput" placeholder="Digite o CEP (somente números)" maxlength="8" />
+        <button id="btnBuscarCEP">Buscar CEP</button>
+        <div>
+            <input type="text" id="rua" placeholder="Rua" readonly />
+            <input type="text" id="bairro" placeholder="Bairro" readonly />
+            <input type="text" id="cidade" placeholder="Cidade" readonly />
+            <input type="text" id="uf" placeholder="UF" readonly />
+            <input type="text" id="ibge" placeholder="IBGE" readonly />
+        </div>
+        <p id="textoCEP"></p>
+    </section>
+
+    <section id="usuarioSection">
+        <h1>Buscar Usuário (JSONPlaceholder)</h1>
+        <input type="text" id="nomeUsuarioInput" placeholder="Digite um nome" />
+        <button id="btnBuscarUsuario">Buscar Usuário</button>
+    </section>
+
+    <section id="gatoSection">
+        <h1>Imagem Aleatória de Gato</h1>
+        <button id="btnBuscarGato">Buscar Gato</button>
+        <img id="imagemGato" alt="Imagem de gato" />
+    </section>
+
+    <section id="cachorroSection">
+        <h1>Imagem Aleatória de Cachorro</h1>
+        <button id="btnBuscarCachorro">Buscar Cachorro</button>
+        <img id="imagemCachorro" alt="Imagem de cachorro" />
+    </section>
+
+    <section id="conselhoSection">
+        <h1>Conselho do Dia</h1>
+        <button id="btnBuscarConselho">Buscar Conselho</button>
+        <p id="paragrafoConselho"></p>
+    </section>
+
+    <section id="idadeSection">
+        <h1>Estimador de Idade pelo Nome (Agify)</h1>
+        <input type="text" id="nomeIdadeInput" placeholder="Digite um nome" />
+        <button id="btnBuscarIdade">Buscar Idade</button>
+        <p id="resultadoIdade"></p>
+    </section>
+
+    <section id="climaSection">
+        <h1>Consultar Clima Atual (OpenWeatherMap)</h1>
+        <input type="text" id="cidadeInput" placeholder="Digite o nome da cidade" />
+        <button id="btnBuscarClima">Buscar Clima</button>
+        <div id="resultadoClima"></div>
+    </section>
+
+    <section id="ipSection">
+        <h1>Descubra seu IP Público (ipify)</h1>
+        <button id="btnBuscarIP">Mostrar meu IP</button>
+        <p id="resultadoIP"></p>
+    </section>
+
+    <script src="home.js"></script>
+</body>
+
+</html>

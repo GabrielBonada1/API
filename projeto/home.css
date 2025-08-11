@@ -1,0 +1,137 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Estilo do body */
+body {
+    background: #f4f7f8;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 20px;
+    gap: 40px;
+    min-height: 100vh;
+}
+
+/* Cada seção vai ficar dentro de um container branco com sombra */
+section {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+}
+
+/* Título */
+h1 {
+    margin-bottom: 30px;
+    color: #2c3e50;
+    font-size: 1.8rem;
+    text-align: center;
+}
+
+/* Inputs e botões - reutilizando estilo do seu modelo */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    color: #555;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+input:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+/* Para os inputs readonly, mudar o background e o cursor */
+input[readonly] {
+    background-color: #eee;
+    cursor: default;
+}
+
+/* Botão */
+button {
+    margin-top: 10px;
+    padding: 12px 20px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    width: 100%;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+/* Imagens gato e cachorro com largura controlada */
+img {
+    max-width: 100%;
+    border-radius: 10px;
+    margin-top: 15px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* Parágrafos de texto de resultado */
+p, div#resultadoClima {
+    margin-top: 20px;
+    font-size: 1rem;
+    color: #555;
+    text-align: center;
+}
+
+/* Para o resultado do clima, pode ter múltiplas linhas, centraliza */
+#resultadoClima h2 {
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+/* Caso queira colocar os inputs em linha, estilo extra */
+.organizacao {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Se quiser, o container com inputs do CEP pode ser flex */
+#cepSection > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#cepSection > div input {
+    flex: 1 1 48%;
+    min-width: 150px;
+    margin-bottom: 10px;
+}
+
+/* Pequeno ajuste para telas menores */
+@media (max-width: 600px) {
+    body {
+        padding: 30px 10px;
+    }
+    section {
+        max-width: 100%;
+        padding: 20px;
+    }
+}
